@@ -103,7 +103,20 @@ curl http://localhost:8080/books
 
 ## Screenshots
 
-<!-- Add Postman screenshots here, e.g. ![Create book](screenshots/create-book.png) -->
+### List all books
+![List all books](screenshots/list-books.png)
+
+### Get a book by id
+![Get book by id](screenshots/get-book-by-id.png)
+
+### Search by category
+![Search by category](screenshots/search-by-category.png)
+
+### Book not found (404)
+![Book not found](screenshots/book-not-found.png)
+
+### Delete a book
+![Delete a book](screenshots/delete-book.png)
 
 ## Limitations and Future Improvements
 
